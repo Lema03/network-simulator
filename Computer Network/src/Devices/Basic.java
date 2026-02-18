@@ -1,4 +1,5 @@
 package Devices;
+import Protocols.MacAdressGenerator;
 import java.util.Random;
 
 public abstract class Basic {
@@ -8,9 +9,8 @@ public abstract class Basic {
 
     Random random = new Random();
 
-    public Basic (){
-        this.nome = "Unknown";
-        this.macAd = "Unknown";
-        this.ip = "Unknown";
+    public Basic (String nome){
+        this.nome = nome;
+        this.macAd = MacAdressGenerator.macAdressGenerator();
     }
 }
